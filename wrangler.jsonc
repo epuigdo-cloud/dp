@@ -1,0 +1,27 @@
+/**
+ * For more details on how to configure Wrangler, refer to:
+ * https://developers.cloudflare.com/workers/wrangler/configuration/
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "dp",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-03-03",
+    "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "domopersonal-db",
+          "database_id": "22e8ec61-2ddf-4113-8462-40718b56e99d"
+        }
+    ],
+    "secrets_store_secrets": [
+        {
+            "store_id": "b1d96f17cbb74e888cc3fdb8140a5861",
+            "binding": "SECRET",
+            "secret_name": "DP"
+        }
+    ],
+	"observability": {
+		"enabled": true
+	}
+}
